@@ -10,7 +10,7 @@ This is a public static site, not an authenticated private dashboard. Backups co
 
 ## Desktop and phone
 
-Open the same HTTPS URL in your browser. On iPhone, Safari → Share → Add to Home Screen. This is a browser shortcut, not an offline PWA.
+Open the same HTTPS URL in your browser. On iPhone, Safari → Share → Add to Home Screen. A manifest supports standalone opening. Closed-app push and offline delivery are not configured. See UPGRADE-NOTES.md for private character imports and notification behavior.
 
 ## GitHub Pages
 
